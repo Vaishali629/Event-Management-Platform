@@ -25,8 +25,9 @@ Requirements: Node.js/npm and a reachable MongoDB database.
    ```
 
    Open the Vite URL printed in the terminal (normally
-   `http://localhost:5173`). The frontend calls `http://localhost:5000/api` by
-   default; set `VITE_API_URL` if the API is hosted elsewhere.
+   `http://localhost:5173`). The frontend uses the deployed Render API by default:
+   `https://event-management-platform-ur8j.onrender.com/api`. Set `VITE_API_URL`
+   in `frontend/.env` to override it.
 
 ## First administrator
 
